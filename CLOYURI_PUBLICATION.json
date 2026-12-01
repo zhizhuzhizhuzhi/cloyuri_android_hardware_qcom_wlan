@@ -1,0 +1,8 @@
+{
+  "path": "hardware/qcom/wlan",
+  "repository": "cloyuri_android_hardware_qcom_wlan",
+  "source_revision": "719e4a9d3177f0d347b015998bcae683f2602e7b",
+  "history": "current source snapshot; upstream ancestry is not included",
+  "excluded_files": [],
+  "verified_upstream_test_keys": []
+}
